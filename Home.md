@@ -16,4 +16,5 @@ also used Anime studio.
 * codes well documented and easy to reuse.
 * functional in-game cutscenes 
 * text-box for cutscenes
+* in-game currency system
 * and much more
