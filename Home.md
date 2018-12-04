@@ -5,7 +5,7 @@ also used Anime studio.
 ## features :
 * story mode
 * check point system
-* fully working ragdolls
+* fully working ragdoll system
 * water shaders
 * box 2d physics
 * fully implemented in-app purchases
